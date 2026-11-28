@@ -1,55 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="t d">
-  <title id="t">Josman Lara — Systems Engineering and Full Stack Development</title>
-  <desc id="d">Futuristic dark navy technology banner with cyan circuit paths, network globe and server architecture.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#030712"/><stop offset=".55" stop-color="#09172D"/><stop offset="1" stop-color="#06101F"/>
-    </linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0879FF"/><stop offset=".5" stop-color="#20B8FF"/><stop offset="1" stop-color="#67F5FF"/>
-    </linearGradient>
-    <radialGradient id="halo"><stop offset="0" stop-color="#087BFF" stop-opacity=".28"/><stop offset="1" stop-color="#087BFF" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" stroke="#60A5FA" stroke-opacity=".09" fill="none"/>
-      <circle cx="0" cy="0" r="1.5" fill="#60A5FA" fill-opacity=".22"/>
-    </pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <rect width="1600" height="420" fill="url(#bg)"/>
-  <rect width="1600" height="420" fill="url(#grid)"/>
-  <ellipse cx="1270" cy="200" rx="410" ry="310" fill="url(#halo)"/>
-  <g fill="none" stroke="url(#line)" stroke-width="2" opacity=".65">
-    <path d="M0 74H180L222 116H410L452 74H670"/>
-    <path d="M0 126H110L152 168H350L392 126H560"/>
-    <path d="M0 344H228L270 302H480L520 342H690"/>
-    <path d="M1600 72H1442L1400 114H1288L1246 72H1120"/>
-    <path d="M1600 136H1500L1458 178H1354L1312 220H1210"/>
-    <path d="M1600 348H1428L1386 306H1198"/>
-    <path d="M880 0V55L920 95V150"/><path d="M1050 420V352L1092 310V260"/>
-    <path d="M1168 0V50L1208 90V142"/>
-  </g>
-  <g fill="#60E7FF" filter="url(#glow)">
-    <circle cx="222" cy="116" r="4"/><circle cx="452" cy="74" r="4"/><circle cx="392" cy="126" r="4"/>
-    <circle cx="1400" cy="114" r="4"/><circle cx="1312" cy="220" r="4"/><circle cx="270" cy="302" r="4"/>
-    <circle cx="1386" cy="306" r="4"/><circle cx="920" cy="95" r="4"/><circle cx="1092" cy="310" r="4"/>
-  </g>
-  <g transform="translate(1160 68)" fill="none" stroke="#37BDF8" opacity=".72">
-    <circle cx="170" cy="136" r="116" stroke-width="1.5"/>
-    <circle cx="170" cy="136" r="88" stroke-dasharray="5 10"/>
-    <ellipse cx="170" cy="136" rx="116" ry="44"/>
-    <ellipse cx="170" cy="136" rx="48" ry="116"/>
-    <path d="M54 136H286M170 20V252M88 54L252 218M252 54L88 218" opacity=".5"/>
-    <path d="M70 98C120 65 210 62 270 100M70 174C128 210 220 207 270 172" opacity=".6"/>
-    <circle cx="170" cy="136" r="7" fill="#56E6FF" filter="url(#glow)"/>
-  </g>
-  <g transform="translate(1370 270)" stroke="#258AFF" stroke-width="2" fill="#10294B">
-    <path d="M0 70V12L44 0L88 12V70Z"/><path d="M100 70V0L144 12V70Z"/>
-    <path d="M12 26H76M12 40H76M12 54H76M112 26H132M112 40H132M112 54H132" stroke="#48DDFB" opacity=".8"/>
-  </g>
-  <path d="M0 394H1600" stroke="url(#line)" stroke-width="2" opacity=".7"/>
-  <text x="92" y="176" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="750" letter-spacing="2">JOSMAN LARA</text>
-  <text x="98" y="232" fill="#A8C9ED" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" letter-spacing="5">SYSTEMS ENGINEERING</text>
-  <text x="98" y="278" fill="#48DDFB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="4">FULL STACK SOFTWARE DEVELOPMENT</text>
-  <rect x="98" y="310" width="210" height="4" rx="2" fill="url(#line)"/>
-  <text x="98" y="352" fill="#9BB8D9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2">DESIGN  ·  BUILD  ·  IMPROVE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="470" viewBox="0 0 1600 470" role="img" aria-labelledby="title desc">
+<title id="title">Josman Lara — Engineering portfolio</title>
+<desc id="desc">Premium dark engineering banner with a luminous system architecture, connected services and data layers.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030712"/><stop offset=".55" stop-color="#07172b"/><stop offset="1" stop-color="#020814"/></linearGradient>
+<linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1677ff"/><stop offset=".55" stop-color="#22d3ee"/><stop offset="1" stop-color="#a5f3fc"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#122b49" stop-opacity=".92"/><stop offset="1" stop-color="#071426" stop-opacity=".82"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#0b84ff" stop-opacity=".30"/><stop offset="1" stop-color="#0b84ff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#60a5fa" stroke-opacity=".10"/><circle cx="0" cy="0" r="1.25" fill="#67e8f9" fill-opacity=".2"/></pattern>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".3"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="470" fill="url(#bg)"/><rect width="1600" height="470" fill="url(#grid)"/><ellipse cx="1180" cy="220" rx="520" ry="380" fill="url(#aura)"/>
+<g fill="none" stroke="url(#cyan)" stroke-width="2" stroke-opacity=".55">
+<path d="M0 76H170L214 120H410L454 76H690"/><path d="M0 136H112L156 180H340L384 136H550"/><path d="M0 366H240L284 322H470L514 366H720"/>
+<path d="M1600 74H1456L1412 118H1278L1234 74H1110"/><path d="M1600 144H1500L1456 188H1358L1314 232H1200"/><path d="M1600 364H1430L1386 320H1208"/>
+<path d="M920 0V55L958 93V145M1080 470V382L1118 344V290M1190 0V50L1228 88V140"/>
+</g>
+<g fill="#67e8f9" filter="url(#glow)"><circle cx="214" cy="120" r="4"/><circle cx="454" cy="76" r="4"/><circle cx="384" cy="136" r="4"/><circle cx="1412" cy="118" r="4"/><circle cx="1314" cy="232" r="4"/><circle cx="284" cy="322" r="4"/><circle cx="1386" cy="320" r="4"/><circle cx="958" cy="93" r="4"/><circle cx="1118" cy="344" r="4"/></g>
+<g transform="translate(1065 72)" filter="url(#shadow)">
+<path d="M230 20L450 146L230 272L10 146Z" fill="#0b1c33" fill-opacity=".72" stroke="#1d8bff" stroke-opacity=".65"/>
+<path d="M230 20V272M10 146L230 272L450 146M10 146L230 20L450 146" fill="none" stroke="#38bdf8" stroke-opacity=".32"/>
+<path d="M48 150L230 255L412 150" fill="none" stroke="#22d3ee" stroke-opacity=".26" stroke-dasharray="5 8"/>
+<g><rect x="62" y="94" width="112" height="58" rx="9" fill="url(#panel)" stroke="#269cff"/><rect x="194" y="46" width="112" height="58" rx="9" fill="url(#panel)" stroke="#38d5f5"/><rect x="326" y="94" width="92" height="58" rx="9" fill="url(#panel)" stroke="#269cff"/><rect x="194" y="166" width="112" height="58" rx="9" fill="url(#panel)" stroke="#38d5f5"/></g>
+<g fill="#dff7ff" font-family="Arial,sans-serif" font-size="10" letter-spacing="1" text-anchor="middle"><text x="118" y="119">APPLICATION</text><text x="118" y="134" fill="#38bdf8">LAYER</text><text x="250" y="71">SERVICE</text><text x="250" y="86" fill="#38bdf8">LOGIC</text><text x="372" y="119">DATA</text><text x="372" y="134" fill="#38bdf8">LAYER</text><text x="250" y="191">DELIVERY</text><text x="250" y="206" fill="#38bdf8">PIPELINE</text></g>
+<g stroke="url(#cyan)" stroke-width="2" fill="none" filter="url(#glow)"><path d="M174 123L194 91M306 91L326 123M250 104V166M118 152L194 181M372 152L306 181"/></g>
+</g>
+<g transform="translate(1440 292)" stroke="#229bff" stroke-width="1.5" fill="#0c2542" opacity=".92"><path d="M0 88V8L42 -4L84 8V88Z"/><path d="M94 88V-12L136 0V88Z"/><path d="M12 24H72M12 42H72M12 60H72M106 14H124M106 34H124M106 54H124" stroke="#51e2fa" opacity=".72"/><circle cx="68" cy="24" r="2.5" fill="#67e8f9"/><circle cx="68" cy="42" r="2.5" fill="#67e8f9"/></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="94" y="130" fill="#67e8f9" font-size="14" font-weight="700" letter-spacing="5">ENGINEERING PORTFOLIO  /  2026</text><text x="90" y="218" fill="#f8fafc" font-size="68" font-weight="750" letter-spacing="1.5">JOSMAN LARA</text><text x="96" y="272" fill="#c7d9ef" font-size="23" letter-spacing="4">SYSTEMS ENGINEERING</text><text x="96" y="316" fill="#53dff5" font-size="18" letter-spacing="3">FULL STACK SOFTWARE DEVELOPMENT</text><rect x="96" y="350" width="236" height="4" rx="2" fill="url(#cyan)"/><text x="96" y="390" fill="#9db7d6" font-size="14" letter-spacing="2.6">ANALYZE  ·  DESIGN  ·  BUILD  ·  IMPROVE</text></g>
+<path d="M0 438H1600" stroke="url(#cyan)" stroke-width="2" opacity=".65"/>
 </svg>
